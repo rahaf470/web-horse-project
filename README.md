@@ -7,4 +7,4 @@ A website project developed using HTML, CSS, and JavaScript.
 - Darkest
 
 ## Live Website
-https://rahaf470.github.io/my.new.wep/
+https://rahaf470.github.io/my.new.wep/darkest-1.html
