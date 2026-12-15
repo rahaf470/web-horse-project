@@ -1,10 +1,21 @@
-# My Web Project
+Web Development Project
 
-A website project developed using HTML, CSS, and JavaScript.
+About the Project
 
-## Project Pages
-- Horse
-- Darkest
+A web development project featuring interactive web pages built using HTML, CSS, and JavaScript.
 
-## Live Website
+Project Pages
+
+* Horse
+* Darkest
+
+Technologies Used
+
+* HTML
+* CSS
+* JavaScript
+
+Live Demo
+
+View Live Website
 https://rahaf470.github.io/my.new.wep/darkest-1.html
