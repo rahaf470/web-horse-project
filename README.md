@@ -15,4 +15,4 @@ Technologies Used
 
 
 Live Demo
-https://rahaf470.github.io/my.new.wep/darkest-1.html
+https://rahaf470.github.io/web-horse-project/darkest-1.html
